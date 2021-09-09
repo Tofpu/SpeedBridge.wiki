@@ -1,0 +1,11 @@
+### How to create an island
+1. Find a suitable location for the island.
+2. Set up the spots. (island's spawn, position 1, position 2, and the endpoint)
+3. To create an island, execute `/island create (slot)` - the slot has to be unique.
+4. To set the island's spawn point, execute `/island set spawn`.
+5. To set the island's endpoint, execute `/island set endpoint`.
+6. To set the island's positions 1 & 2  
+  6-1. To set the position 1, go to the first bottom corner of the island, execute `island set position1`.  
+  6-2. To set the position 2, go to the second top corner of the island, execute `/island set position2`.  
+7. To complete the setup, execute `/island finish` and the island should become available.
+8. You're done!

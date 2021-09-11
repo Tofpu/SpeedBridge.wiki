@@ -18,4 +18,3 @@
 | `/island cancel` | `/cancel` | N/A | Cancels your current island setup | island.modify |
 | `/island reload` | N/A | N/A | Applies the new changes | island.reload |
 | `/island expansions` | N/A | N/A | Lists the PlaceholderAPI expansions | island.info |
-| `/island guide` | N/A | N/A | A simple guide for starters | island.info |
